@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3921-score-validator](https://github.com/lalith557/Leetcode-Solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/lalith557/Leetcode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3996-even-number-of-knight-moves](https://github.com/lalith557/Leetcode-Solutions/tree/master/3996-even-number-of-knight-moves) |
+| [4024-nearest-available-drone](https://github.com/lalith557/Leetcode-Solutions/tree/master/4024-nearest-available-drone) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/lalith557/Leetcode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
@@ -719,6 +720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2367-number-of-arithmetic-triplets](https://github.com/lalith557/Leetcode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/lalith557/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3833-count-dominant-indices](https://github.com/lalith557/Leetcode-Solutions/tree/master/3833-count-dominant-indices) |
+| [4024-nearest-available-drone](https://github.com/lalith557/Leetcode-Solutions/tree/master/4024-nearest-available-drone) |
 ## Bracket Sequences
 |  |
 | ------- |

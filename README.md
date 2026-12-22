@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3838-weighted-word-mapping](https://github.com/lalith557/Leetcode-Solutions/tree/master/3838-weighted-word-mapping) |
 | [3866-first-unique-even-element](https://github.com/lalith557/Leetcode-Solutions/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/lalith557/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/lalith557/Leetcode-Solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/lalith557/Leetcode-Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3917-count-indices-with-opposite-parity](https://github.com/lalith557/Leetcode-Solutions/tree/master/3917-count-indices-with-opposite-parity) |
 | [3921-score-validator](https://github.com/lalith557/Leetcode-Solutions/tree/master/3921-score-validator) |
@@ -720,6 +721,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2367-number-of-arithmetic-triplets](https://github.com/lalith557/Leetcode-Solutions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/lalith557/Leetcode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3833-count-dominant-indices](https://github.com/lalith557/Leetcode-Solutions/tree/master/3833-count-dominant-indices) |
+| [3880-minimum-absolute-difference-between-two-values](https://github.com/lalith557/Leetcode-Solutions/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [4024-nearest-available-drone](https://github.com/lalith557/Leetcode-Solutions/tree/master/4024-nearest-available-drone) |
 ## Bracket Sequences
 |  |

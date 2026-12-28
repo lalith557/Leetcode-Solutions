@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3925-concatenate-array-with-reverse](https://github.com/lalith557/Leetcode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [3996-even-number-of-knight-moves](https://github.com/lalith557/Leetcode-Solutions/tree/master/3996-even-number-of-knight-moves) |
 | [4024-nearest-available-drone](https://github.com/lalith557/Leetcode-Solutions/tree/master/4024-nearest-available-drone) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/lalith557/Leetcode-Solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/lalith557/Leetcode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Hash Table
 |  |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/lalith557/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/lalith557/Leetcode-Solutions/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3866-first-unique-even-element](https://github.com/lalith557/Leetcode-Solutions/tree/master/3866-first-unique-even-element) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/lalith557/Leetcode-Solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/lalith557/Leetcode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Math
 |  |
